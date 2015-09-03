@@ -20,6 +20,7 @@ This section details requirements for the Robot Game (RG) Module.
 * Match Timer With Audio Cues:  The match timer must also support audio playback for key events
   * These key events are defined to be: Match Start, Match Stop, and X Seconds Left.  The "X Seconds Left" Should be user configurable, however default will be 30.
 * Paper Score Recording: Software will provide (or allow use of a third party) paper score sheet that can be inputted by a "Scorekeeper" at an event in this software.
+* Practice And Officials Matches: Software must allow for practice matches and official matches with visible distinction on the Score Display.
 * Score Entry with Realtime Score Calc: Software must allow for score entry and support realtime calculation of the score as it is entered. 
   * Software must also allow editing of submitted match scores.
   * Software may support networked score entry, provided proper security is in place to prevent unauthorized access.
